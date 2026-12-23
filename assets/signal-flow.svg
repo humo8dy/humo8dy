@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="330" viewBox="0 0 1500 330" role="img" aria-labelledby="title desc">
+  <title id="title">SCCP Global Title inspection signal flow</title>
+  <desc id="desc">A left-to-right pipeline from PCAP or hex input through M3UA, SCCP, TCAP, and MAP parsing to routing and loop audits, producing Markdown and Mermaid reports.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c1415"/><stop offset="1" stop-color="#121a20"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#62dfba"/><stop offset="1" stop-color="#15947e"/></linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#dcb365"/></marker>
+  </defs>
+  <rect width="1500" height="330" rx="22" fill="url(#bg)"/>
+  <path d="M0 0H1500V7H0Z" fill="url(#accent)"/>
+  <text x="48" y="54" fill="#e9f4ef" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="23" font-weight="750" letter-spacing="2">TRACE → DECODE → AUDIT → REPORT</text>
+  <text x="1450" y="52" text-anchor="end" fill="#7eaa9e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="2">SCCP GT INSPECTOR / CONCEPTUAL FLOW</text>
+
+  <g font-family="Inter, ui-sans-serif, system-ui, sans-serif">
+    <rect x="42" y="112" width="230" height="132" rx="15" fill="#142722" stroke="#2c9078" stroke-width="1.8"/>
+    <text x="157" y="151" text-anchor="middle" fill="#78dfbf" font-size="14" font-weight="700" letter-spacing="2">01 / INPUT</text>
+    <text x="157" y="190" text-anchor="middle" fill="#f1f7f4" font-size="25" font-weight="750">PCAP / Hex</text>
+    <text x="157" y="218" text-anchor="middle" fill="#91b9ac" font-size="13">Capture or byte stream</text>
+
+    <path d="M276 178H326" stroke="#dcb365" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+    <rect x="336" y="112" width="430" height="132" rx="15" fill="#142329" stroke="#4e8190" stroke-width="1.8"/>
+    <text x="551" y="151" text-anchor="middle" fill="#96d6df" font-size="14" font-weight="700" letter-spacing="2">02 / PROTOCOL DECODE</text>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" font-weight="700" text-anchor="middle">
+      <rect x="360" y="174" width="78" height="42" rx="8" fill="#1c3a41"/><text x="399" y="201" fill="#e1f5f5">M3UA</text>
+      <rect x="447" y="174" width="78" height="42" rx="8" fill="#1c3a41"/><text x="486" y="201" fill="#e1f5f5">SCCP</text>
+      <rect x="534" y="174" width="86" height="42" rx="8" fill="#1c3a41"/><text x="577" y="201" fill="#e1f5f5">TCAP</text>
+      <rect x="629" y="174" width="111" height="42" rx="8" fill="#1c3a41"/><text x="684" y="201" fill="#e1f5f5">MAP</text>
+    </g>
+
+    <path d="M770 178H820" stroke="#dcb365" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+    <rect x="830" y="112" width="300" height="132" rx="15" fill="#2b2519" stroke="#ad8445" stroke-width="1.8"/>
+    <text x="980" y="151" text-anchor="middle" fill="#edc77e" font-size="14" font-weight="700" letter-spacing="2">03 / ANALYSIS</text>
+    <text x="980" y="188" text-anchor="middle" fill="#fff2d9" font-size="21" font-weight="750">Routing Audit</text>
+    <text x="980" y="215" text-anchor="middle" fill="#e1c38b" font-size="16">Duplicate / Ping-Pong</text>
+
+    <path d="M1134 178H1184" stroke="#dcb365" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+    <rect x="1194" y="112" width="264" height="132" rx="15" fill="#142923" stroke="#398f72" stroke-width="1.8"/>
+    <text x="1326" y="151" text-anchor="middle" fill="#82dfb8" font-size="14" font-weight="700" letter-spacing="2">04 / OUTPUT</text>
+    <text x="1326" y="190" text-anchor="middle" fill="#effaf4" font-size="24" font-weight="750">Markdown</text>
+    <text x="1326" y="218" text-anchor="middle" fill="#a1cfbb" font-size="18">+ Mermaid</text>
+  </g>
+  <path d="M42 278H1458" stroke="#47665e" stroke-opacity=".55" stroke-dasharray="4 8"/>
+  <text x="750" y="304" text-anchor="middle" fill="#76978c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="2">SHARED C++17 ANALYSIS CORE  ·  LINUX CLI  ·  OPTIONAL LOCAL GUI  ·  NATIVE WINDOWS GUI</text>
+</svg>

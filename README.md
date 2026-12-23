@@ -1,128 +1,184 @@
 <div align="center">
 
-# Hussain Mohamed
-### Telecom Core Network Engineer | CS & IMS | Cybersecurity Enthusiast
+<img src="./assets/hero-banner.svg" alt="ZOSAR — Hussain Mohamed, Core Mobile Network Engineer" width="100%" />
 
-Egypt · Open to professional connections and technical collaboration
+### Core Mobile Network Engineer · CS / IMS Voice · C++17 Telecom & Security Tooling
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-0F8B78?style=for-the-badge)](https://humo8dy.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/hussain-mohamed-eg/)
-[![Root-Me](https://img.shields.io/badge/Root--Me-Write--ups-8B5CF6?style=for-the-badge)](https://github.com/humo8dy/CTF/tree/main/Root-me)
-[![CyberTalents](https://img.shields.io/badge/CyberTalents-Profile-111827?style=for-the-badge)](https://cybertalents.com/members/HUMO8DY/profile)
-[![GitHub](https://img.shields.io/badge/GitHub-humo8dy-181717?style=for-the-badge&logo=github)](https://github.com/humo8dy)
+**I work at the intersection of voice-core engineering, protocol analysis, and practical security research.**
+
+[Portfolio](https://humo8dy.github.io/) · [SCCP GT Inspector](https://github.com/humo8dy/sccp-gt-inspector) · [CTF Research](https://github.com/humo8dy/CTF) · [LinkedIn](https://www.linkedin.com/in/hussain-mohamed-eg/)
 
 </div>
 
 ---
 
-## About Me
-
-I am a Telecom Core Network Engineer with 4+ years of experience across mobile core operations, integration, delivery, and customer support. My primary domain is **Circuit Switched (CS) and IP Multimedia Subsystem (IMS)** voice core networks.
-
-Alongside telecom engineering, I actively develop my cybersecurity skills through hands-on challenges on CyberTalents and Root-Me, authorized lab environments, reverse engineering, digital forensics, network analysis, steganography, and security research.
-
-I enjoy understanding how complex systems work, troubleshooting them methodically, and documenting practical technical findings.
-
-## Professional Focus
+## 01 / Engineering Focus
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### Telecom Core Networks
+**TELECOM CORE**
 
-- CS Core and IMS
-- Voice Core integration and delivery
-- Mobile voice services and troubleshooting
-- SIP, Diameter, SS7, MAP, ISUP and BICC
-- 2G / 3G / 4G / 5G core network concepts
-- Multi-vendor environments: Ericsson and Huawei
+CS Core · IMS · SIP · SS7 · MAP · TCAP · SCCP · ISUP · BICC · CAMEL · Diameter · Voice-service troubleshooting
 
 </td>
 <td width="50%" valign="top">
 
-### Cybersecurity
+**SOFTWARE & SYSTEMS**
 
-- CTF challenge solving and technical write-ups
-- Web application security
-- Binary exploitation fundamentals
-- Malware reverse engineering
-- Digital forensics and memory analysis
-- Threat hunting and incident investigation
+C++17 · CMake · Win32 · Linux · Python · Git · protocol tooling · reproducible builds · self-hosted systems and backups
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**SECURITY & REVERSE ENGINEERING**
+
+Ghidra · radare2 · gdb · FTK Imager · nmap · network analysis · malware analysis · digital forensics
+
+</td>
+<td width="50%" valign="top">
+
+**RESEARCH PRACTICE**
+
+CyberTalents · Root-Me · authorized labs · methodical troubleshooting · clear technical write-ups
 
 </td>
 </tr>
 </table>
 
-## Technical Toolkit
+<img src="./assets/stack-matrix.svg" alt="Signaling and Core, Systems and Tooling, and Security and Reverse Engineering stack matrix" width="100%" />
 
-**Telecom:** CS Core · IMS · SIP · Diameter · SS7 · MAP · ISUP · BICC · VoLTE concepts
+## 02 / Featured Engineering
 
-**Security & Reverse Engineering:** Burp Suite · Ghidra · radare2 · Volatility · GDB · pwntools
-
-**Systems & Scripting:** Linux · Bash · Python · C/C++ · Git
-
-*Tools are used as appropriate to each project and lab; this list is not intended to imply equal production experience with every technology.*
-
-## Featured Engineering Project
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### [SCCP Global Title Inspector](https://github.com/humo8dy/sccp-gt-inspector)
 
-A C++17 toolkit for inspecting, decoding, validating, and auditing SS7 / SCCP Global Title records. Linux CLI, optional loopback-only web GUI, and native Windows GUI share one parsing and analysis core.
+<sub>FLAGSHIP · C++17 · RELEASE v1.0.1</sub>
 
-- [Engineering case study](https://humo8dy.github.io/case-studies/sccp-gt-inspector/)
-- [Published release v1.0.1](https://github.com/humo8dy/sccp-gt-inspector/releases/tag/v1.0.1)
-- 335 core and GUI test checks passed in the published release validation.
+A multi-platform toolkit for inspecting, decoding, validating, and auditing SCCP Global Title data and signaling traces.
 
-## Featured Work
+- Shared C++17 parsing and analysis core.
+- Linux command-line interface and optional loopback-only localhost GUI.
+- Native Windows GUI built around the same core.
+- Longest-prefix routing analysis, duplicate detection, and ping-pong loop auditing.
+- Markdown and Mermaid report generation.
+- **335 core and GUI validation checks** passed in the v1.0.1 release validation.
 
-### Cybersecurity & CTF
+[Source](https://github.com/humo8dy/sccp-gt-inspector) · [v1.0.1 Release](https://github.com/humo8dy/sccp-gt-inspector/releases/tag/v1.0.1) · [Engineering Case Study](https://humo8dy.github.io/case-studies/sccp-gt-inspector/)
 
-| Project | Description |
+</td>
+<td width="50%" valign="top">
+
+### [CyberTalents & Root-Me Research](https://github.com/humo8dy/CTF)
+
+<sub>CTF · REVERSE ENGINEERING · FORENSICS</sub>
+
+A structured collection of challenge investigations, reproducible steps, analysis notes, and supporting code.
+
+- CyberTalents: Malware Reverse Engineering, Web Exploitation, and Digital Forensics, alongside other challenge areas.
+- Root-Me: network analysis, WPA3-SAE traffic work, and PNG EMD steganography.
+- Write-ups focus on the reasoning, evidence, commands, and validation—not just the final result.
+
+[CTF Repository](https://github.com/humo8dy/CTF) · [Root-Me Write-ups](https://github.com/humo8dy/CTF/tree/main/Root-me) · [Portfolio Knowledge Base](https://humo8dy.github.io/ctfs/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Telecom & Systems Utilities
+
+<sub>PROTOCOL TOOLING · LINUX · HOMELAB</sub>
+
+I build focused C++17 utilities around telecom signaling and protocol inspection, with an emphasis on a shared core, predictable behavior, portable builds, and useful reports. The SCCP GT Inspector is the current flagship example.
+
+I also value self-hosted systems discipline: Linux administration, repeatable workflows, and backup practices using tools such as Restic.
+
+[Engineering Portfolio](https://humo8dy.github.io/) · [SCCP GT Inspector](https://github.com/humo8dy/sccp-gt-inspector)
+
+</td>
+<td width="50%" valign="top">
+
+### How I Approach Engineering
+
+<sub>OBSERVE · REASON · VERIFY</sub>
+
+- Start from traces, logs, protocol fields, and reproducible evidence.
+- Separate parsing, analysis, presentation, and platform-specific code.
+- Validate behavior with focused test checks and realistic edge cases.
+- Document findings so another engineer or student can follow the path.
+
+</td>
+</tr>
+</table>
+
+### SCCP / Global Title Inspection Flow
+
+<img src="./assets/signal-flow.svg" alt="PCAP or hex input flows through M3UA, SCCP, TCAP, and MAP decoding, routing and loop audit, then Markdown and Mermaid reports" width="100%" />
+
+## 03 / Experience & Domain Snapshot
+
+**Core Mobile Network Engineering** — CS and IMS voice services, core-network integration and delivery, back-office voice-core support, KPI and service troubleshooting, and live operational environments.
+
+**Regional telecom delivery context** — Ericsson Egypt, alongside earlier Huawei Egypt/Tunisia engagements and project exposure involving Orange Egypt, Tunisie Telecom, Huawei ETAC, and Telecom Egypt. Work has covered multi-vendor CS/IMS environments, delivery coordination, and customer-facing technical support.
+
+**Education**
+
+- BSc — Communications & Electronics Engineering, CIC.
+- BSc — Electrical & Control Engineering, Cape Breton University, Canada.
+- Diploma — Information Security, Ain Shams University.
+
+## 04 / Selected Research Paths
+
+| Area | What I investigate |
 |---|---|
-| [CTF Write-ups](https://github.com/humo8dy/CTF) | A growing, structured collection across **CyberTalents and Root-Me**, including web security, exploitation, reverse engineering, digital forensics, threat hunting, network analysis, and steganography. |
-| [Root-Me write-ups](https://github.com/humo8dy/CTF/tree/main/Root-me) | Dedicated Root-Me challenge notes, including FTP packet-trace analysis, WPA3-SAE traffic decryption, and PNG EMD steganography. |
+| Malware Reverse Engineering | Static/dynamic triage, Windows binaries, program behavior, and indicators. |
+| Web Exploitation | Request handling, application behavior, input validation, and practical web vulnerabilities in labs. |
+| Digital Forensics | Memory and disk artifacts, timelines, metadata, and evidence-led investigation. |
+| Network Analysis | Packet captures, protocol flows, authentication exchanges, and signaling behavior. |
+| Steganography | File structure, image properties, and extraction logic. |
 
-### Selected Root-Me investigations
+[Browse all write-ups →](https://github.com/humo8dy/CTF)
 
-- **[FTP - authentication](https://github.com/humo8dy/CTF/tree/main/Root-me/Network/FTP%20-%20authentication):** Analyze an IBM i Communications Trace, distinguish an FTP control session from a Telnet decoy, and recover the FTP authentication exchange.
-- **[WPA3 - SAE](https://github.com/humo8dy/CTF/tree/main/Root-me/Network/WPA3%20-%20SAE):** Reconstruct WPA3-SAE session key material from a leaked mask, validate SAE Confirm frames, and decrypt a lab capture.
-- **[PNG - EMD](https://github.com/humo8dy/CTF/tree/main/Root-me/Steganography/PNG%20-%20EMD):** Analyze an 8-bit grayscale PNG and implement Exploiting Modification Direction extraction with a C++17 helper.
+## 05 / System View
 
-### Selected CyberTalents investigations
+```mermaid
+flowchart LR
+    A[Observe: PCAP / Hex / Logs] --> B[Decode: Protocols & Structures]
+    B --> C[Analyze: Routing / Behavior / Artifacts]
+    C --> D[Validate: Tests / Evidence / Reproduction]
+    D --> E[Document: Markdown / Mermaid]
+    classDef signal fill:#12352d,stroke:#39a889,color:#e8fff6,stroke-width:1.5px;
+    classDef analysis fill:#332819,stroke:#c99a4d,color:#fff1d4,stroke-width:1.5px;
+    class A,B signal;
+    class C,D analysis;
+    class E signal;
+```
 
-- **[Fisherman — Digital Forensics](https://github.com/humo8dy/CTF/tree/main/Cybertalents/Digital%20Forensics/fisherman):** Memory dump investigation, indicator extraction, and analysis of custom encoding and XOR-based transformations.
-- **[Invisible — Digital Forensics](https://github.com/humo8dy/CTF/tree/main/Cybertalents/Digital%20Forensics/Invisible):** Windows memory forensics with Volatility 3 and investigation of extracted artifacts.
-- **[CyberTalents Profile](https://cybertalents.com/members/HUMO8DY/profile):** CTF activity and challenge progress.
+## 06 / Links & Activity
 
-## Portfolio
+<div align="center">
 
-The [personal portfolio](https://humo8dy.github.io/) includes an engineering case study, an interactive command simulator, a public GitHub activity dashboard, and an expanded professional timeline.
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-0F8B78?style=for-the-badge&logo=githubpages&logoColor=white)](https://humo8dy.github.io/)
+[![SCCP Release](https://img.shields.io/badge/SCCP_GT_INSPECTOR-v1.0.1-C28A3D?style=for-the-badge)](https://github.com/humo8dy/sccp-gt-inspector/releases/tag/v1.0.1)
+[![CTF Research](https://img.shields.io/badge/CTF-CyberTalents_%2F_Root--Me-315D72?style=for-the-badge)](https://github.com/humo8dy/CTF)
 
-## Education
+[GitHub](https://github.com/humo8dy) · [Portfolio](https://humo8dy.github.io/) · [Engineering Case Study](https://humo8dy.github.io/case-studies/sccp-gt-inspector/) · [CTF Knowledge Base](https://humo8dy.github.io/ctfs/) · [LinkedIn](https://www.linkedin.com/in/hussain-mohamed-eg/)
 
-- BSc, Communications & Electronics Engineering — CIC
-- BSc, Electrical & Control Engineering — Cape Breton University, Canada
-- Diploma, Information Security — Ain Shams University
-
-## Current Interests
-
-- Mobile core voice evolution and IMS architecture
-- VoLTE / VoNR and 5G core technologies
-- Practical penetration testing in authorized lab environments
-- Digital forensics, reverse engineering, and threat hunting
-- Clear technical documentation and knowledge sharing across CyberTalents and Root-Me
-
-## Get in Touch
-
-- **LinkedIn:** [Hussain Mohamed](https://www.linkedin.com/in/hussain-mohamed-eg/)
-- **CyberTalents:** [HUMO8DY](https://cybertalents.com/members/HUMO8DY/profile)
-- **GitHub:** [@humo8dy](https://github.com/humo8dy)
+</div>
 
 ---
 
 <div align="center">
 
-*Engineering reliable networks. Investigating security. Learning by doing.*
+*Engineering reliable networks. Building useful tools. Investigating systems with evidence.*
+
+**Hussain Mohamed · `humo8dy` · ZOSAR**
 
 </div>
