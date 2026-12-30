@@ -168,7 +168,7 @@ flowchart LR
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-0F8B78?style=for-the-badge&logo=githubpages&logoColor=white)](https://humo8dy.github.io/)
 [![SCCP Release](https://img.shields.io/badge/SCCP_GT_INSPECTOR-v1.0.1-C28A3D?style=for-the-badge)](https://github.com/humo8dy/sccp-gt-inspector/releases/tag/v1.0.1)
 [![CTF Research](https://img.shields.io/badge/CTF-CyberTalents_%2F_Root--Me-315D72?style=for-the-badge)](https://github.com/humo8dy/CTF)
-[![Support on Ko-fi](https://img.shields.io/badge/Support%20on-Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/humo8dy)
+<a href="https://ko-fi.com/humo8dy" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Support%20on-Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Support on Ko-fi"></a>
 
 [GitHub](https://github.com/humo8dy) · [Portfolio](https://humo8dy.github.io/) · [Engineering Case Study](https://humo8dy.github.io/case-studies/sccp-gt-inspector/) · [CTF Knowledge Base](https://humo8dy.github.io/ctfs/) · [LinkedIn](https://www.linkedin.com/in/hussain-mohamed-eg/)
 
@@ -176,7 +176,7 @@ flowchart LR
 
 ---
 
-If my open-source tools or CTF write-ups helped you, you can [support my work on Ko-fi](https://ko-fi.com/humo8dy).
+If my open-source tools or CTF write-ups helped you, you can <a href="https://ko-fi.com/humo8dy" target="_blank" rel="noopener noreferrer">support my work on Ko-fi</a>.
 
 <div align="center">
 
